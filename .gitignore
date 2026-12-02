@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+
+.env.*
+!.env.example
+backend/.agents/
+backend/.claude/
+backend/.windsurf/
+backend/skills-lock.json
+.DS_Store
