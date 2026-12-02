@@ -5,7 +5,7 @@ services:
     plan: free
     region: virginia
     branch: main
-    dockerCommand: "sh -c './node_modules/.bin/prisma migrate deploy && exec node --import tsx src/index.ts'"
+    dockerCommand: /app/backend/src/start-render.sh
     healthCheckPath: /health/db
     envVars:
       - key: DATABASE_URL
